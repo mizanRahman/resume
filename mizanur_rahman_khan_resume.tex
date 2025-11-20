@@ -1,0 +1,175 @@
+%-------------------------
+% Resume in Latex
+% Structure based on Sourabh Bajaj's template
+% Content adapted for Mizanur Rahman Khan (Strategic Leader Strategy)
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+% \input{glyphtounicode} % Commented out to prevent LuaLaTeX errors
+
+\pagestyle{fancy}
+\fancyhf{} % Clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate PDF is machine readable/ATS parsable
+% \pdfgentounicode=1 % Commented out to prevent LuaLaTeX errors
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{\href{https://mizanrahman.github.io/}{\Large Mizanur Rahman Khan}} & Email: \href{mailto:mizan.cse.buet@gmail.com}{mizan.cse.buet@gmail.com}\\
+  \textit{Staff-Level Software Engineer | Distributed Systems Architect} & Mobile: \href{tel:+4915209492927}{+49 152 0949 2927} \\
+  \href{https://www.linkedin.com/in/mizanurrahmankhan}{linkedin.com/in/mizanurrahmankhan} & Berlin, Germany \\
+  \href{https://mizanrahman.github.io/}{mizanrahman.github.io} & \\
+\end{tabular*}
+
+
+%-----------SUMMARY-----------------
+\section{Professional Summary}
+    \small{Distinguished Software Engineer with 14+ years of experience architecting high-availability distributed systems and leading technical strategy for global consumer platforms. Expert in transforming legacy monoliths into scalable microservices architectures on AWS. Proven track record of technical leadership, having scaled engineering teams from single digits to 30+ members while delivering critical platforms serving millions of concurrent users. Specializes in event-driven patterns, cloud-native infrastructure, and performance engineering.}
+
+
+%-----------CORE COMPETENCIES-----------------
+\section{Core Competencies}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Architecture \& Design}{: Microservices, Event-Driven Architecture, Domain-Driven Design (DDD), Distributed Systems, RESTful APIs, High Scalability Strategy} \\
+     \textbf{Languages \& Frameworks}{: Java (Expert), Spring Boot, Spring Cloud, Play Framework, AngularJS} \\
+     \textbf{Cloud \& DevOps}{: AWS (Lambda, EC2, S3, RDS), Terraform (IaC), Docker, Kubernetes, Jenkins CI/CD, OpenRewrite} \\
+     \textbf{Data \& Observability}{: PostgreSQL, Apache Kafka, Distributed Tracing, Monitoring \& Alerting (ELK, Prometheus/Grafana)} \\
+     \textbf{Leadership}{: Engineering Strategy, Cross-functional Team Leadership, Mentorship, Agile/Scrum, Tech Spec Definition}
+    }}
+ \end{itemize}
+
+
+%-----------EXPERIENCE-----------------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {AUTO1 Group}{Berlin, Germany}
+      {Senior Software Engineer}{June 2021 -- Present}
+      \resumeItemListStart
+        \resumeItem{\textbf{Platform Architecture \& Scale:} Architecting scalable backend solutions for Europe's largest automotive marketplace, handling millions of transactions across multiple international markets.}
+        \resumeItem{\textbf{Cloud Modernization:} Led the strategic migration of legacy AWS Lambda infrastructure to Amazon Linux 2, significantly improving runtime performance, security compliance, and reducing cold-start latencies.}
+        \resumeItem{\textbf{Infrastructure as Code (IaC):} Automated complex infrastructure provisioning using Terraform and maintained robust Jenkins CI/CD pipelines, reducing deployment times and minimizing environment drift.}
+        \resumeItem{\textbf{Observability Engineering:} Enhanced system transparency by implementing distributed tracing and domain-specific metrics dashboards, enabling proactive incident resolution and performance tuning.}
+        \resumeItem{\textbf{Developer Productivity:} Automated platform-wide dependency updates and code refactoring using OpenRewrite recipes, reducing technical debt maintenance overhead by approx. 40\%.}
+        \resumeItem{\textbf{Technical Strategy:} Authoring detailed Request for Comments (RFCs) and technical specifications to align cross-functional teams on architectural direction for new product initiatives.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Kona Software Lab Ltd.}{Dhaka, Bangladesh}
+      {Senior Software Engineer \& Technical Lead}{July 2014 -- June 2021}
+      \resumeItemListStart
+        \resumeItem{\textbf{Engineering Leadership:} Directed technical delivery for 3-5 cross-functional teams comprising 30+ engineers. Mentored senior and junior developers, establishing engineering best practices and code quality standards.}
+        \resumeItem{\textbf{Microservices Transformation:} Spearheaded the transition from monolithic structures to a Domain-Driven Design (DDD) based microservices architecture, enabling independent scaling of business modules.}
+        \resumeItem{\textbf{High-Scale Systems:} Designed and delivered enterprise platforms capable of supporting millions of concurrent users, focusing on sub-second latency and 99.99\% availability.}
+        \resumeItem{\textbf{Process Optimization:} Established comprehensive DevOps practices, including automated testing frameworks and continuous delivery pipelines, which accelerated release cycles from monthly to weekly.}
+        \resumeItem{\textbf{Strategic Delivery:} Successfully delivered 5+ major platform initiatives from ideation to production, aligning technical execution with high-growth business objectives.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Relisource Technologies Ltd.}{Dhaka, Bangladesh}
+      {Software Engineer}{August 2012 -- July 2014}
+      \resumeItemListStart
+        \resumeItem{Developed distributed service-oriented systems integrating RF-enabled devices for real-time location tracking.}
+        \resumeItem{Leveraged Big Data technologies (Hadoop, Hive) to process large datasets for asset management analytics.}
+        \resumeItem{Designed and developed API-centric, RESTful web applications for asset management systems.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {REVE Systems}{Dhaka, Bangladesh}
+      {Junior Software Engineer}{April 2012 -- August 2012}
+      \resumeItemListStart
+        \resumeItem{Engineered a high-performance Media Gateway Controller for VoIP networks, optimizing for millions of concurrent calls.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------EDUCATION-----------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Bangladesh University of Engineering and Technology (BUET)}{Dhaka, Bangladesh}
+      {Bachelor of Science in Computer Science and Engineering}{2007 -- 2012}
+  \resumeSubHeadingListEnd
+
+\end{document}

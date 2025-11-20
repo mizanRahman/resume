@@ -1,0 +1,95 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+% --- MODERNCV THEME SETTINGS ---
+\moderncvstyle{banking} % 'banking' style is professional, full-width, and excellent for senior roles
+\moderncvcolor{blue}    % Color options: 'blue' (default), 'orange', 'green', 'red', 'purple', 'grey' and 'black'
+
+% --- PACKAGES ---
+\usepackage[utf8]{inputenc}
+\usepackage[top=2cm, bottom=2cm, left=2cm, right=2cm]{geometry}
+\usepackage{enumitem} % For tighter lists
+
+% --- PERSONAL DATA ---
+\name{Mizanur Rahman}{Khan}
+% IMPROVEMENT: Added vertical space, bold weight, and theme color to distinctively separate Role from Name
+% \title{\vspace{1mm}\textcolor{color1}{\textbf{Staff-Level Software Engineer | Distributed Systems Architect}}}
+\address{Seeburger str. 43}{13581 Berlin}{Germany}
+\phone[mobile]{+49 152 0949 2927}
+\email{mizan.cse.buet@gmail.com}
+\social[linkedin]{mizanurrahmankhan}
+\homepage{mizanrahman.github.io}
+
+% --- CONTENT ---
+\begin{document}
+
+% --- HEADER ---
+\makecvtitle
+\vspace*{-5mm} % Adjusted whitespace to let the header breathe better
+
+% --- PROFESSIONAL SUMMARY ---
+\section{Professional Summary}
+\small{
+Distinguished Software Engineer with 14+ years of experience architecting high-availability distributed systems and leading technical strategy for global consumer platforms. Expert in transforming legacy monoliths into scalable microservices architectures on AWS. Proven track record of technical leadership, having scaled engineering teams from single digits to 30+ members while delivering critical platforms serving millions of concurrent users. Specializes in event-driven patterns, cloud-native infrastructure, and performance engineering for high-throughput Fintech and Automotive marketplaces.
+}
+
+% --- CORE COMPETENCIES ---
+\section{Core Competencies}
+\begin{itemize}[leftmargin=0.6cm, label={\textbullet}, nolistsep]
+    \item \textbf{Architecture \& Design:} Microservices, Event-Driven Architecture, Domain-Driven Design (DDD), Distributed Systems Patterns, RESTful APIs, High Scalability Strategy.
+    \item \textbf{Languages \& Frameworks:} Java (Expert), Spring Boot, Spring Cloud, Play Framework, AngularJS.
+    \item \textbf{Cloud \& DevOps:} AWS (Lambda, EC2, S3, RDS), Terraform (IaC), Docker, Kubernetes, Jenkins CI/CD, OpenRewrite.
+    \item \textbf{Data \& Observability:} PostgreSQL, Kafka, Distributed Tracing, Monitoring \& Alerting (ELK, Prometheus).
+    \item \textbf{Technical Leadership:} Engineering Strategy, Cross-functional Team Leadership (30+ engineers), Mentorship, Agile/Scrum implementation, Tech Spec Definition.
+\end{itemize}
+
+% --- PROFESSIONAL EXPERIENCE ---
+\section{Professional Experience}
+
+\cventry{June 2021 -- Present}{Senior Software Engineer}{AUTO1 Group}{Berlin, Germany}{}{
+\begin{itemize}[nosep, leftmargin=0.5cm]
+    \item \textbf{Platform Architecture \& Scale:} Architecting scalable backend solutions for Europe's largest automotive marketplace, handling millions of transactions across multiple international markets.
+    \item \textbf{Cloud Modernization:} Led the strategic migration of legacy AWS Lambda infrastructure to Amazon Linux 2, significantly improving runtime performance, security compliance, and reducing cold-start latencies.
+    \item \textbf{Infrastructure as Code (IaC):} Automated complex infrastructure provisioning using Terraform and maintained robust Jenkins CI/CD pipelines, reducing deployment times and minimizing environment drift.
+    \item \textbf{Observability Engineering:} Enhanced system transparency by implementing distributed tracing and domain-specific metrics dashboards, enabling proactive incident resolution and performance tuning.
+    \item \textbf{Developer Productivity:} Automated platform-wide dependency updates and code refactoring using OpenRewrite recipes, reducing technical debt maintenance overhead by approx. 40\%.
+    \item \textbf{Technical Strategy:} Authoring detailed Request for Comments (RFCs) and technical specifications to align cross-functional teams on architectural direction for new product initiatives.
+\end{itemize}
+}
+
+\vspace{3mm}
+
+\cventry{July 2014 -- June 2021}{Senior Software Engineer \& Technical Lead}{Kona Software Lab Ltd.}{Dhaka, Bangladesh}{}{
+\begin{itemize}[nosep, leftmargin=0.5cm]
+    \item \textbf{Engineering Leadership:} Directed technical delivery for 3-5 cross-functional teams comprising 30+ engineers. Mentored senior and junior developers, establishing engineering best practices and code quality standards.
+    \item \textbf{Microservices Transformation:} Spearheaded the transition from monolithic structures to a Domain-Driven Design (DDD) based microservices architecture, enabling independent scaling of business modules.
+    \item \textbf{High-Scale Systems:} Designed and delivered enterprise platforms capable of supporting millions of concurrent users, focusing on sub-second latency and 99.99\% availability.
+    \item \textbf{Process Optimization:} Established comprehensive DevOps practices, including automated testing frameworks and continuous delivery pipelines, which accelerated release cycles from monthly to weekly.
+    \item \textbf{Strategic Delivery:} Successfully delivered 5+ major platform initiatives from ideation to production, aligning technical execution with high-growth business objectives.
+\end{itemize}
+}
+
+\vspace{3mm}
+
+% --- EARLY CAREER ---
+\section{Early Career}
+
+\cventry{Aug 2012 -- July 2014}{Software Engineer}{Relisource Technologies Ltd.}{Dhaka, Bangladesh}{}{
+\begin{itemize}[nosep, leftmargin=0.5cm]
+    \item Developed distributed service-oriented systems integrating RF-enabled devices for real-time location tracking.
+    \item Leveraged Big Data technologies (Hadoop, Hive) to process large datasets for asset management analytics.
+\end{itemize}
+}
+
+\vspace{2mm}
+
+\cventry{April 2012 -- Aug 2012}{Junior Software Engineer}{REVE Systems}{Dhaka, Bangladesh}{}{
+\begin{itemize}[nosep, leftmargin=0.5cm]
+    \item Engineered a high-performance Media Gateway Controller for VoIP networks, optimizing for millions of concurrent calls.
+\end{itemize}
+}
+
+% --- EDUCATION ---
+\section{Education}
+\cventry{2007 -- 2012}{Bachelor of Science in Computer Science and Engineering}{Bangladesh University of Engineering and Technology (BUET)}{Dhaka}{}{}
+
+\end{document}
